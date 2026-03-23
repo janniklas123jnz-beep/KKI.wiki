@@ -1,0 +1,1 @@
+Eine kurze Informations-Wiki über unser Projekt 
